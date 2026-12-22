@@ -1,5 +1,5 @@
 # Start from Alpine.
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 # Provide target OS & architecture.
 ARG TARGETOS
